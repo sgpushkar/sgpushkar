@@ -87,18 +87,6 @@ Building interfaces that feel alive.
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=sgpushkar&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sgpushkar&theme=tokyonight&hide_border=true&layout=compact" height="165" />
-
-<img src="https://nirzak-streak-stats.vercel.app/?user=sgpushkar&theme=tokyonight&hide_border=true" />
-
-</div>
 
 ---
 
