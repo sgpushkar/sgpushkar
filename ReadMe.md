@@ -10,6 +10,12 @@
 [![Pinterest](https://img.shields.io/badge/Pinterest-E60023?style=flat-square&logo=pinterest&logoColor=white)](https://pinterest.com/wallflowerfreak)
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=flat-square&logo=reddit&logoColor=white)](https://reddit.com/user/Existing-Banana-1182)
 
+<br/>
+
+### ☕ Enjoyed my work? Buy me a chai!
+
+<a href="https://chai4.me/pushkar" target="_blank" title="Support pushkar on Chai4Me" style="display:inline-flex;align-items:center;justify-content:center;background:#ffffff;padding:12px 48px;border-radius:16px;text-decoration:none;border:2px solid #e5e7eb;box-shadow:0 4px 16px rgba(0,0,0,0.12);"><img src="https://chai4.me/icons/wordmark.png" alt="Support me on Chai4Me" style="height:40px;object-fit:contain;"/></a>
+
 </div>
 
 ---
